@@ -1,0 +1,55 @@
+name: pocket_tasks
+description: "A new Flutter project."
+
+publish_to: 'none' # Remove this line if you wish to publish to pub.dev
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.9.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+  connectivity_plus: ^6.0.3
+  cupertino_icons: ^1.0.8
+  dart_ipify: ^1.1.1
+  dartz: ^0.10.1
+  device_info_plus: ^10.1.0
+  dio: ^5.4.3
+  equatable: ^2.0.5
+  firebase_core: ^3.3.0
+  firebase_messaging: ^15.0.3
+  flutter_bloc: ^8.1.3
+  flutter_local_notifications: ^17.2.1
+  flutter_secure_storage: ^9.2.2
+  flutter_svg: ^2.2.3
+  freezed_annotation: ^2.4.1
+  get_it: ^7.6.7
+  go_router: ^17.1.0
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+  intl_phone_field: ^3.2.0
+  json_annotation: ^4.9.0
+  local_auth: ^2.2.0
+  package_info_plus: ^8.0.0
+  path_provider: ^2.1.3
+  permission_handler: ^11.3.1
+  shared_preferences: ^2.2.3
+  shimmer: ^3.0.0
+  toastification: ^2.0.0
+  uuid: ^4.5.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  build_runner: ^2.4.9
+  flutter_lints: ^5.0.0
+  freezed: ^2.5.2
+  json_serializable: ^6.8.0
+  
+flutter:
+
+  uses-material-design: true
+
+  
